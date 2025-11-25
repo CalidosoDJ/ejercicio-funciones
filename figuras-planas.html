@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <title>Figuras planas</title>
+</head>
+
+<body>
+    <header></header>
+    <nav class="navbar navbar-expand-lg p-3 mb-2 bg-primary fs-5">
+        <div class="container-fluid">
+            <a class="navbar-brand fs-4" href="#">Funciones & Math</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavDropdown"
+                aria-controls="navbarNavDropdown" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNavDropdown">
+                <ul class="navbar-nav">
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="/index.html">Inicio</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="/figuras-planas.html">Figuras planas</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="/volumenes-solidos.html">Volúmenes de figuras sólidas</a>
+                    </li>
+
+                </ul>
+            </div>
+        </div>
+    </nav>
+    <main class="container-fluid">
+        <h1>Cálculos de figuras planas</h1>
+        <section class="d-flex align-items-center">
+            <img src="/assets/img/cubo.jpeg" class="card-img-top w-25 d-block" alt="cubo" />
+            <section>
+                <label for="num1" class="form-label">Ingresa un numero 1: </label>
+                <input type="text" class="form-control w-100 h-25" name="num1" id="num1">
+                <label for="num2" class="form-label">Ingresa un numero 2: </label>
+                <input type="text" class="form-control w-100 h-25" name="num2" id="num2">
+                <label for="num3" class="form-label">Ingresa un numero 3: </label>
+                <input type="text" class="form-control w-100 h-25" name="num3" id="num3"> <br>
+
+                <div class="row">
+                    <div class="col">
+                        <button type="button" class="btn btn-success" onclick="cubo()">Calcular</button>
+                    </div>
+                </div>
+                <p id="resultado"></p>
+            </section>
+        </section>
+
+        <br> <br>
+
+        <section class="d-flex align-items-center">
+            <img src="/assets/img/rectangulo.jpeg" class="card-img-top w-25 d-block" alt="recantagulo" />
+            <section>
+                <label for="valor1" class="form-label">Ingrese un valor 1: </label>
+                <input type="text" class="form-control w-100 h-25" name="valor1" id="valor1">
+                <label for="valor2" class="form-label">Ingrese un valor 2: </label>
+                <input type="text" class="form-control w-100 h-25" name="valor2" id="valor2">
+                <label for="valor3" class="form-label">Ingrese un valor 3: </label>
+                <input type="text" class="form-control w-100 h-25" name="valor3" id="valor3"> <br>
+
+                <div class="row">
+                    <div class="col">
+                        <button type="button" class="btn btn-success" onclick="paralelepipedo()">Calcular</button>
+                    </div>
+                </div>
+                <p id="result"></p>
+            </section>
+        </section>
+        
+        <br> <br>
+
+        <section class="d-flex align-items-center">
+            <img src="/assets/img/cilindro.jpeg" class="card-img-top w-25 d-block" alt="cilindro" />
+            <section>
+                <p><strong>π es: 3.1416 y radio al cuadrado: r²</strong></p>
+                <label for="radio" class="form-label">Ingrese el valor de radio "r": </label>
+                <input type="text" class="form-control w-100 h-25" name="radio" id="radio">
+                <label for="altura" class="form-label">Ingrese el valor de altura "h": </label>
+                <input type="text" class="form-control w-100 h-25" name="altura" id="altura"> <br>
+
+                <div class="row">
+                    <div class="col">
+                        <button type="button" class="btn btn-success" onclick="cilindro()">Calcular</button>
+                    </div>
+                </div>
+                <p id="resultadoCilindro"></p>
+            </section>
+        </section>
+
+        <section class="d-flex align-items-center">
+            <img src="/assets/img/Esfera.jpeg" class="card-img-top w-25 d-block" alt="esfera" />
+            <section>
+                <p><strong>π es: 3.1416 y radio al cubo: r³</strong></p>
+                <label for="radio" class="form-label">Ingrese un valor de radio "r": </label>
+                <input type="text" class="form-control w-100 h-25" name="radio" id="radio">
+                <br>
+
+                <div class="row">
+                    <div class="col">
+                        <button type="button" class="btn btn-success" onclick="esfera()">Calcular</button>
+                    </div>
+                </div>
+                <p id="resultadoEsfera"></p>
+            </section>
+        </section> <br>
+
+        <section class="d-flex align-items-center">
+            <img src="/assets/img/Cono.jpeg" class="card-img-top w-25 d-block" alt="cuadrado" />
+            <section>
+                <label for="radio" class="form-label">Ingrese el valor de radio "r": </label>
+                <input type="number" class="form-control w-100 h-25" name="radio" id="radio">
+                <label for="altura" class="form-label">Ingrese el valor de altura "h": </label>
+                <input type="number" class="form-control w-100 h-25" name="altura" id="altura"> <br>
+
+                <div class="row">
+                    <div class="col">
+                        <button type="button" class="btn btn-success" onclick="cono()">Calcular</button>
+                    </div>
+                </div>
+                <p id="resultadoCono"></p>
+            </section>
+        </section>
+    </main>
+    <aside>
+        <section></section>
+    </aside>
+    <footer></footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+
+    <script type="text/javascript" src="/assets/js/figuras-planas.js"></script>
+</body>
+
+</html>

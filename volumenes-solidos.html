@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <title>Volumenes</title>
+</head>
+
+<body>
+    <header></header>
+    <nav class="navbar navbar-expand-lg p-3 mb-2 bg-primary fs-5">
+        <div class="container-fluid">
+            <a class="navbar-brand fs-4" href="#">Funciones & Math</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavDropdown"
+                aria-controls="navbarNavDropdown" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNavDropdown">
+                <ul class="navbar-nav">
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="/index.html">Inicio</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="/figuras-planas.html">Figuras planas</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="/volumenes-solidos.html">Volúmenes de figuras sólidas</a>
+                    </li>
+
+                </ul>
+            </div>
+        </div>
+    </nav>
+    <main>
+        <h1>Calculos de volúmenes sólidos</h1>
+        <section class="d-flex align-items-center">
+            <img src="/assets/img/triangulo.png" class="card-img-top w-25 d-block" alt="triangulo" />
+            <section>
+                <label for="base" class="form-label">Ingresa la base: </label>
+                <input type="text" class="form-control w-100 h-25" name="base" id="base">
+                <label for="altura" class="form-label">Ingresa la altura: </label>
+                <input type="text" class="form-control w-100 h-25" name="altura" id="altura">
+                <br>
+                <div class="row">
+                    <div class="col">
+                        <button type="button" class="btn btn-success" onclick="areaTriangulo()">Calcular</button>
+                    </div>
+                </div>
+                <p id="resulTriangulo"></p>
+            </section>
+        </section>
+        <br>
+        <section class="d-flex align-items-center">
+            <img src="/assets/img/paralelogramo.png" class="card-img-top w-25 d-block" alt="paralelogramo" />
+            <section>
+                <label for="bas" class="form-label">Ingresa la base: </label>
+                <input type="number" class="form-control w-100 h-25" name="bas" id="bas">
+                <label for="altur" class="form-label">Ingresa la altura: </label>
+                <input type="number" class="form-control w-100 h-25" name="altur" id="altur"> <br>
+
+                <div class="row">
+                    <div class="col">
+                        <button type="button" class="btn btn-success" onclick="areaP()">Calcular</button>
+                    </div>
+                </div>
+                <p id="resultadoP"></p>
+            </section>
+        </section>
+        <br>
+        <section class="d-flex align-items-center">
+            <img src="/assets/img/recta.png" class="card-img-top w-25 d-block" alt="recta" />
+            <section>
+                <label for="rec_base" class="form-label">Ingresa la base: </label>
+                <input type="text" class="form-control w-100 h-25" name="rec_base" id="rec_base">
+                <label for="rec_altura" class="form-label">Ingresa la altura: </label>
+                <input type="text" class="form-control w-100 h-25" name="rec_altura" id="rec_altura">
+                <br>
+
+                <div class="row">
+                    <div class="col">
+                        <button type="button" class="btn btn-success" onclick="rectangulo()">Calcular</button>
+                    </div>
+                </div>
+                <p id="resultadoR"></p>
+            </section>
+        </section>
+        <br>
+        <section class="d-flex align-items-center">
+            <img src="/assets/img/cuadr.png" class="card-img-top w-25 d-block" alt="cuadrado" />
+            <section>
+                <label for="lado" class="form-label">Ingresa un numero 1: </label>
+                <input type="number" class="form-control w-100 h-25" name="lado" id="lado"> <br>
+
+                <div class="row">
+                    <div class="col">
+                        <button type="button" class="btn btn-success" onclick="cuadrado()">Calcular</button>
+                    </div>
+                </div>
+                <p id="resultadoC"></p>
+            </section>
+        </section>
+        <br>
+        <section class="d-flex align-items-center">
+            <img src="/assets/img/rombo.png" class="card-img-top w-25 d-block" alt="rombo" />
+            <section>
+                <label for="diag_mayor" class="form-label">Ingresa diagonal mayor (D): </label>
+                <input type="number" class="form-control w-100 h-25" name="diag_mayor" id="diag_mayor">
+                <label for="diag_menor" class="form-label">Ingresa diagonal menor (d): </label>
+                <input type="number" class="form-control w-100 h-25" name="diag_menor" id="diag_menor">
+                <label for="lad" class="form-label">Ingresa el lado: </label>
+                <input type="number" class="form-control w-100 h-25" name="lad" id="lad"> <br>
+
+                <div class="row">
+                    <div class="col">
+                        <button type="button" class="btn btn-success" onclick="rombo()">Calcular</button>
+                    </div>
+                </div>
+                <p id="resultadoRombo"></p>
+            </section>
+        </section>
+        <br>
+        <section class="d-flex align-items-center">
+            <img src="/assets/img/cometa.png" class="card-img-top w-25 d-block" alt="cometa" />
+            <section>
+                <label for="diagonalmy" class="form-label">Ingresa diagonal mayor: </label>
+                <input type="number" class="form-control w-100 h-25" name="diagonalmy" id="diagonalmy">
+                <label for="diagonalmn" class="form-label">Ingresa diagonal menor: </label>
+                <input type="number" class="form-control w-100 h-25" name="diagonalmn" id="diagonalmn">
+                <label for="ladoo" class="form-label">Ingresa el lado: </label>
+                <input type="number" class="form-control w-100 h-25" name="ladoo" id="ladoo"> <br>
+
+                <div class="row">
+                    <div class="col">
+                        <button type="button" class="btn btn-success" onclick="cometa()">Calcular</button>
+                    </div>
+                </div>
+                <p id="resultadoCometa"></p>
+            </section>
+        </section>
+        <br>
+        <section class="d-flex align-items-center">
+            <img src="/assets/img/trapecio.jpeg" class="card-img-top w-25 d-block" alt="trapecio" />
+            <section>
+                <label for="base_mayor" class="form-label">Ingresa la base mayor: </label>
+                <input type="number" class="form-control w-100 h-25" name="base_mayor" id="base_mayor">
+                <label for="base_menor" class="form-label">Ingresa la base menor: </label>
+                <input type="number" class="form-control w-100 h-25" name="base_menor" id="base_menor">
+                <label for="altu" class="form-label">Ingresa la altura: </label>
+                <input type="number" class="form-control w-100 h-25" name="altu" id="altu"> <br>
+
+                <div class="row">
+                    <div class="col">
+                        <button type="button" class="btn btn-success" onclick="trapecio()">Calcular</button>
+                    </div>
+                </div>
+                <p id="resultadoTrap"></p>
+            </section>
+        </section>
+        <br>
+        <section class="d-flex align-items-center">
+            <img src="/assets/img/ciruclo.png" class="card-img-top w-25 d-block" alt="circulo" />
+            <section>
+                <p><strong>π es: 3.1416</strong></p>
+                <label for="radio" class="form-label">Ingresa el radio: </label>
+                <input type="number" class="form-control w-100 h-25" name="radio" id="radio">
+                <br>
+                <div class="row">
+                    <div class="col">
+                        <button type="button" class="btn btn-success" onclick="circulo()">Calcular</button>
+                    </div>
+                </div>
+                <p id="resultadoCirculo"></p>
+            </section>
+        </section>
+        <br>
+    </main>
+    <aside>
+        <section></section>
+    </aside>
+    <footer></footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+    <script src="/assets/js/volumenes.js"></script>
+</body>
+
+</html>
